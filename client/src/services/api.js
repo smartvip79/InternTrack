@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: " https://interntrack-prj8.onrender.com"
+    baseURL: "https://interntrack-prj8.onrender.com"
 });
 
 API.interceptors.request.use((config) => {
