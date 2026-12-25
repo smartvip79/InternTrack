@@ -10,7 +10,7 @@ const applicationRoutes =
 
 const app = express();
 
-//app.use(cors());
+app.use(cors());
 app.use(cors({
     origin: "https://interntrack-1-8ug2.onrender.com"
 }));
