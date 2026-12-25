@@ -148,6 +148,35 @@ Postman is used to test authentication and application management APIs.
 - Third-Year Student
 - Full Stack Developer
 
+
+
+## Code0 Integration
+
+Code0 was used during the development of InternTrack to assist with project development, debugging, and testing.
+
+### Activity 1: Project Setup
+Used Code0 to understand the MERN stack project structure and configure the development environment.
+
+
+
+### Activity 2: Backend Development
+Used Code0 to assist with Express.js routes, MongoDB integration, and backend functionality.
+
+### Activity 3: Frontend Development
+Used Code0 to assist with React components and dashboard development.
+
+
+### Activity 4: API Testing
+Used Code0 to help test and validate API endpoints.
+
+
+### Activity 5: Bug Fixing
+Used Code0 to identify and resolve development errors.
+
+
+
+
 ## License
 
 This project is developed for educational and internship assessment purposes.
+
